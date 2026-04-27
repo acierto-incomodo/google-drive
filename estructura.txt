@@ -1,0 +1,9 @@
+electron-drive-app/
+├── main.js             # Proceso principal de Electron
+├── preload.js          # Script de precarga para el BrowserWindow
+├── offline.html        # Página que se muestra cuando no hay conexión
+├── package.json        # Configuración del proyecto y dependencias
+└── build/              # Carpeta para los iconos de la aplicación
+    ├── icon.png
+    ├── icon.ico
+    └── icon.icns

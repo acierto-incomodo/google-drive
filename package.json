@@ -1,0 +1,54 @@
+{
+  "name": "electron-drive-app",
+  "version": "1.0.0",
+  "description": "Una aplicación de Electron para Google Drive con soporte offline, bandeja del sistema y notificaciones.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder",
+    "postinstall": "electron-builder install-app-deps"
+  },
+  "keywords": [
+    "Electron",
+    "Google Drive",
+    "Offline",
+    "Tray",
+    "Notifications"
+  ],
+  "author": "StormGamesStudios <meliodas.aitor@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^41.3.0",
+    "electron-builder": "^26.8.1",
+    "electron-updater": "^6.8.3"
+  },
+  "dependencies": {
+    "electron-log": "^5.4.3",
+    "is-online": "^12.0.2"
+  },
+  "build": {
+    "appId": "com.stormgamesstudios.google.drive",
+    "productName": "Google Drive",
+    "copyright": "Copyright © 2025 ${author}",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    },
+    "mac": {
+      "category": "public.app-category.productivity",
+      "target": "dmg",
+      "icon": "build/icon.icns"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "build/icon.png"
+    }
+  }
+}

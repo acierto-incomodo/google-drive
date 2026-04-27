@@ -1,0 +1,97 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Electron Drive - Sin Conexión</title>
+    <style>
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        background-color: #f0f2f5;
+        color: #333;
+        text-align: center;
+      }
+      .container {
+        background-color: #fff;
+        padding: 40px 60px;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        max-width: 500px;
+        width: 90%;
+      }
+      h1 {
+        color: #d32f2f;
+        margin-bottom: 20px;
+        font-size: 2em;
+      }
+      p {
+        font-size: 1.1em;
+        line-height: 1.6;
+        margin-bottom: 10px;
+      }
+      .icon {
+        font-size: 4em;
+        color: #d32f2f;
+        margin-bottom: 20px;
+      }
+      .refresh-button {
+        background-color: #1a73e8; /* Color de Google */
+        color: white;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 1.1em;
+        margin-top: 20px;
+        transition: background-color 0.3s ease;
+      }
+      .refresh-button:hover {
+        background-color: #1558b0;
+      }
+
+      /* Soporte para Tema Oscuro */
+      @media (prefers-color-scheme: dark) {
+        body {
+          background-color: #121212;
+          color: #e0e0e0;
+        }
+        .container {
+          background-color: #1e1e1e;
+          box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+        }
+        h1 {
+          color: #ff5252;
+        }
+        p {
+          color: #bbbbbb;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="icon">⚠️</div>
+      <h1>¡Sin Conexión a Internet!</h1>
+      <p>
+        Parece que no tienes conexión a la red. Por favor, verifica tu conexión
+        a internet.
+      </p>
+      <p>Electron Drive necesita una conexión para acceder a Google Drive.</p>
+      <button class="refresh-button" onclick="window.location.reload()">
+        Intentar de Nuevo
+      </button>
+    </div>
+    <script>
+      // Este script es solo para el botón "Intentar de Nuevo"
+      // La lógica principal de verificación de conectividad y recarga
+      // se maneja en el proceso principal (main.js).
+    </script>
+  </body>
+</html>
